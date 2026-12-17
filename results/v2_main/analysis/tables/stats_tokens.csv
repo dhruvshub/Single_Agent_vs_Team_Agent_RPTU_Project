@@ -1,0 +1,4 @@
+question,metric,mean_diff,ci95_low,ci95_high,wilcoxon_p,tasks_better,tasks_worse,tasks_tied,n_tasks
+Q1: does the team solve more than a solo agent? (C vs A),total_tokens,636.483333333333,603.8666666666668,673.78375,1.9073486328125e-06,20,0,0,20
+Q2: teamwork or just planning? (C vs B),total_tokens,112.8,87.38333333333331,137.1175,3.814697265625e-06,19,1,0,20
+Control: effect of planning alone (B vs A),total_tokens,523.683333333333,485.7495833333333,564.4170833333334,1.9073486328125e-06,20,0,0,20

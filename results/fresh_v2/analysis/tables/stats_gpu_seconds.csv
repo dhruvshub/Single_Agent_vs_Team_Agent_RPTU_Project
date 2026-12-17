@@ -1,0 +1,4 @@
+question,metric,mean_diff,ci95_low,ci95_high,wilcoxon_p,tasks_better,tasks_worse,tasks_tied,n_tasks
+Q1: does the team solve more than a solo agent? (C vs A),gpu_seconds,7.218165,6.197380166666667,8.235064291666669,1.9073486328125e-06,20,0,0,20
+Q2: teamwork or just planning? (C vs B),gpu_seconds,0.76385,-0.5003462499999995,1.8929785416666662,0.06372261047363281,14,6,0,20
+Control: effect of planning alone (B vs A),gpu_seconds,6.454315,5.167360041666666,8.007461291666667,1.9073486328125e-06,20,0,0,20

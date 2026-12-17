@@ -1,0 +1,10 @@
+torch
+transformers>=4.44
+huggingface_hub
+datasets
+numpy
+pandas
+scipy
+matplotlib
+pytest
+statsmodels

@@ -1,0 +1,4 @@
+question,baseline,challenger,mean_diff,ci95_low,ci95_high,wilcoxon_p,tasks_better,tasks_worse,tasks_tied,n_tasks
+Q1: does the team solve more than a solo agent? (C vs A),A,C,-0.066666666667,-0.23333333333333334,0.09999999999999999,0.3234054903436743,3,5,12,20
+Q2: teamwork or just planning? (C vs B),B,C,0.033333333333,-0.08333333333333333,0.15,0.5873223123484554,5,4,11,20
+Control: effect of planning alone (B vs A),A,B,-0.1,-0.31666666666666665,0.11666666666666665,0.2628353065227077,4,7,9,20

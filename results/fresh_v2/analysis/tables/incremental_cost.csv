@@ -1,0 +1,4 @@
+comparison,extra_solved_tasks_per_run,extra_tokens_per_run,extra_gpu_seconds_per_run,extra_tokens_per_extra_solved_task,extra_gpu_seconds_per_extra_solved_task,note
+C vs A,-0.9999999999999991,13170.0,144.36330000000004,,,no gain in solved tasks -> cost per extra solved task undefined
+C vs B,-1.9999999999999991,2646.333333333334,15.277000000000044,,,no gain in solved tasks -> cost per extra solved task undefined
+B vs A,1.0,10523.666666666666,129.0863,10523.666666666666,129.0863,

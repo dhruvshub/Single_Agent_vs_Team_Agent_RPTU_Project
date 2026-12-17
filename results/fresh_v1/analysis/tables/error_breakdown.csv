@@ -1,0 +1,4 @@
+setup,name_error,ok,runtime_error,timeout,wrong_answer
+A,3,23,2,0,32
+B,4,23,1,0,32
+C,7,25,2,1,25
