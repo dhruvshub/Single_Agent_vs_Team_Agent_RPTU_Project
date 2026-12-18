@@ -111,7 +111,6 @@ agent_study/   code            scripts/   robustness_checks.py      tests/   off
 notebooks/     01 = protocol v1 only (the project plan), 02 = protocol v2 + fresh tasks (extra work)
 results/       raw results and analysis of the four runs (see results/README.md)
 data/          the two task files and TASK_IDS.md (ids of the 40 tasks, how to recreate them)
-docs/          WEEKLY_REPORT.md
 ```
 
 What the project asked for is the v1 protocol (one model, 3 setups, 20 tasks, 3 runs). Protocol v2 and the fresh-task
